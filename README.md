@@ -78,8 +78,3 @@ Possible next steps
 - Add hierarchical directories instead of a flat namespace.
 - Implement journaling/checkpointing for crash recovery.
 - Ship a CLI shell (ls/cat/rm) on top of the client API for demos.
-
-License
--------
-See `LICENSE` for distribution details.
-
